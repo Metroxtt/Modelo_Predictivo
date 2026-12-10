@@ -1,0 +1,186 @@
+{
+  "num": [
+    "DiasProgramados",
+    "NumLineas",
+    "Unidades",
+    "MontoBruto",
+    "Descuento",
+    "TasaDescuento",
+    "MontoNeto",
+    "Beneficio",
+    "NumDepartamentos",
+    "Mes",
+    "DiaSemana"
+  ],
+  "cat": [
+    "Modalidad",
+    "Mercado",
+    "Region",
+    "Segmento",
+    "TipoTransaccion",
+    "DepartamentoPrincipal"
+  ],
+  "categorias": {
+    "Modalidad": [
+      "First Class",
+      "Same Day",
+      "Second Class",
+      "Standard Class"
+    ],
+    "Mercado": [
+      "Africa",
+      "Europe",
+      "LATAM",
+      "Pacific Asia",
+      "USCA"
+    ],
+    "Region": [
+      "Canada",
+      "Caribbean",
+      "Central Africa",
+      "Central America",
+      "Central Asia",
+      "East Africa",
+      "East of USA",
+      "Eastern Asia",
+      "Eastern Europe",
+      "North Africa",
+      "Northern Europe",
+      "Oceania",
+      "South America",
+      "South Asia",
+      "South of  USA ",
+      "Southeast Asia",
+      "Southern Africa",
+      "Southern Europe",
+      "US Center ",
+      "West Africa",
+      "West Asia",
+      "West of USA ",
+      "Western Europe"
+    ],
+    "Segmento": [
+      "Consumer",
+      "Corporate",
+      "Home Office"
+    ],
+    "TipoTransaccion": [
+      "CASH",
+      "DEBIT",
+      "PAYMENT",
+      "TRANSFER"
+    ],
+    "DepartamentoPrincipal": [
+      "Apparel",
+      "Book Shop",
+      "Discs Shop",
+      "Fan Shop",
+      "Fitness",
+      "Footwear",
+      "Golf",
+      "Health and Beauty ",
+      "Outdoors",
+      "Pet Shop",
+      "Technology"
+    ]
+  },
+  "region_por_mercado": {
+    "Africa": [
+      "Central Africa",
+      "East Africa",
+      "North Africa",
+      "Southern Africa",
+      "West Africa"
+    ],
+    "Europe": [
+      "Eastern Europe",
+      "Northern Europe",
+      "Southern Europe",
+      "Western Europe"
+    ],
+    "LATAM": [
+      "Caribbean",
+      "Central America",
+      "South America"
+    ],
+    "Pacific Asia": [
+      "Central Asia",
+      "Eastern Asia",
+      "Oceania",
+      "South Asia",
+      "Southeast Asia",
+      "West Asia"
+    ],
+    "USCA": [
+      "Canada",
+      "East of USA",
+      "South of  USA ",
+      "US Center ",
+      "West of USA "
+    ]
+  },
+  "promesa_actual": {
+    "First Class": 1,
+    "Same Day": 0,
+    "Second Class": 2,
+    "Standard Class": 4
+  },
+  "metricas": {
+    "Accuracy": 0.694,
+    "Precision": 0.8767,
+    "Recall": 0.5423,
+    "F1": 0.6701,
+    "AUC": 0.7412,
+    "AUC_CV_media": 0.741,
+    "AUC_CV_sd": 0.0058,
+    "Tiempo_s": 4.9013
+  },
+  "tasa_global": 0.5731274941571141,
+  "retraso_modalidad": [
+    {
+      "Modalidad": "First Class",
+      "pedidos": 9602,
+      "tasa": 1.0,
+      "dias_prog": 1.0,
+      "dias_reales": 2.0,
+      "dias_reales_sd": 0.0
+    },
+    {
+      "Modalidad": "Same Day",
+      "pedidos": 3407,
+      "tasa": 0.4837,
+      "dias_prog": 0.0,
+      "dias_reales": 0.4837,
+      "dias_reales_sd": 0.4998
+    },
+    {
+      "Modalidad": "Second Class",
+      "pedidos": 12256,
+      "tasa": 0.7999,
+      "dias_prog": 2.0,
+      "dias_reales": 4.0029,
+      "dias_reales_sd": 1.4142
+    },
+    {
+      "Modalidad": "Standard Class",
+      "pedidos": 37632,
+      "tasa": 0.3985,
+      "dias_prog": 4.0,
+      "dias_reales": 3.9946,
+      "dias_reales_sd": 1.417
+    }
+  ],
+  "medianas": {
+    "DiasProgramados": 4.0,
+    "NumLineas": 3.0,
+    "Unidades": 5.0,
+    "MontoBruto": 509.87,
+    "Descuento": 47.4,
+    "TasaDescuento": 0.09988965009885513,
+    "MontoNeto": 456.87,
+    "Beneficio": 72.64000000000001,
+    "NumDepartamentos": 2.0,
+    "Mes": 6.0,
+    "DiaSemana": 3.0
+  }
+}
